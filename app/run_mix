@@ -1,5 +1,6 @@
 #!/bin/bash
-export PATH="$HOME/.asdf/shims:$PATH"
+exit 0
+
 set -e
 
 BASE=`pwd`
@@ -7,19 +8,7 @@ APP_FILE="$BASE/src/main/assets/app.zip"
 export MIX_ENV=prod
 export MIX_TARGET=android
 
-if [ ! -d "elixir-app" ]; then
-  git clone https://github.com/elixir-desktop/desktop-example-app.git elixir-app
-fi
-
-# using the right runtime versions
-cp .tool-versions elixir-app/
-cd elixir-app
-
-if [ ! -d "deps/desktop" ]; then
-  mix local.hex --force
-  mix local.rebar
-  mix deps.get
-fi
+pushd ..
 
 if [ ! -d "assets/node_modules" ]; then
   cd assets && npm i && cd ..
