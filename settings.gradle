@@ -1,2 +1,2 @@
-rootProject.name = "TodoApp"
+rootProject.name = "mastodon_normalizer"
 include ':app'

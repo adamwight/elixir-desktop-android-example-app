@@ -1,11 +1,11 @@
-package io.elixirdesktop.example
+package us.webflux.normalizer
 
 import android.app.Activity
 import android.os.Bundle
 import android.system.Os
 import android.view.KeyEvent
 import android.view.View
-import io.elixirdesktop.example.databinding.ActivityMainBinding
+import us.webflux.normalizer.databinding.ActivityMainBinding
 import java.io.*
 import java.util.*
 import android.webkit.WebView

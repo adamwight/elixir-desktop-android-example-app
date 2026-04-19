@@ -1,4 +1,4 @@
-package io.elixirdesktop.example
+package us.webflux.normalizer
 
 import android.annotation.SuppressLint
 import android.app.PendingIntent
@@ -125,6 +125,7 @@ class Bridge(private val applicationContext : Context, private var webview : Web
 
             val binDir = "$releaseDir/bin"
 
+            // Os.setenv("RELEASE_SYS_CONFIG", "$releaseDir/update/", false)
             Os.setenv("UPDATE_DIR", "$releaseDir/update/", false)
             Os.setenv("BINDIR", binDir, false)
             Os.setenv("LIBERLANG", "$nativeDir/liberlang.so", false)

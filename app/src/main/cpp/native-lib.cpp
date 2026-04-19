@@ -157,7 +157,7 @@ const char* startErlang(std::string root_dir, std::string log_dir)
 }
 
 extern "C" JNIEXPORT jstring JNICALL
-Java_io_elixirdesktop_example_Bridge_startErlang(
+Java_us_webflux_normalizer_Bridge_startErlang(
         JNIEnv* env,
         jobject /* this */, jstring release_dir, jstring log_dir) {
 

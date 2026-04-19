@@ -4,7 +4,7 @@ plugins {
 }
 
 android {
-    namespace 'io.elixirdesktop.example'
+    namespace 'us.webflux.normalizer'
     compileSdk 33
 
     task buildNum(type: Exec, description: 'Update Elixir App') {
@@ -17,7 +17,7 @@ android {
 
 
     defaultConfig {
-        applicationId "io.elixirdesktop.example"
+        applicationId "us.webflux.normalizer"
         minSdk 29
         targetSdk 33
         versionCode 1
